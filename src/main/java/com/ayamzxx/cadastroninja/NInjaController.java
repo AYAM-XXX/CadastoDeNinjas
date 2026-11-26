@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping
-public class Controller {
+public class NInjaController {
     @GetMapping("/boasVindas")
     public String boasVindas(){
         return "<h1>Ola Mundo</br><br>Essa é minha primeira mensagem eu quebrei a maldição";
