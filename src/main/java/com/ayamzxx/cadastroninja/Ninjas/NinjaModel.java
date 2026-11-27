@@ -1,16 +1,20 @@
-package com.ayamzxx.cadastroninja;
+package com.ayamzxx.cadastroninja.Ninjas;
 
+import com.ayamzxx.cadastroninja.Missoes.MissoesModel;
 import jakarta.persistence.*;
+
+import java.util.List;
 
 @Entity
 @Table(name = "tb_cadastro_de_ninjas")
 public class NinjaModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
     private String name;
     private String email;
     private int idade;
+    private List<MissoesModel> missoes;
     // versionamento dessa model teste git amend
 
     public NinjaModel() {
