@@ -14,7 +14,10 @@ public class NinjaModel {
     private String name;
     private String email;
     private int idade;
-    private List<MissoesModel> missoes;
+    @ManyToOne
+    @JoinColumn(name = "missoes_id")
+    //varios ninja pode ter uma missao
+    private MissoesModel missoes;
     // versionamento dessa model teste git amend
 
     public NinjaModel() {

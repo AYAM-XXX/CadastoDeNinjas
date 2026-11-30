@@ -3,6 +3,8 @@ package com.ayamzxx.cadastroninja.Missoes;
 import com.ayamzxx.cadastroninja.Ninjas.NinjaModel;
 import jakarta.persistence.*;
 
+import java.util.List;
+
 @Entity
 @Table(name = "tb_missoes")
 public class MissoesModel {
@@ -11,5 +13,7 @@ public class MissoesModel {
     private Long id;
     private  String nome;
     private String  dificuldade;
-    private NinjaModel ninka;
+    @OneToMany(mappedBy = "missoes")
+    // uma missao pode ter varios ninjas
+    private List<NinjaModel> nijas;
 }
