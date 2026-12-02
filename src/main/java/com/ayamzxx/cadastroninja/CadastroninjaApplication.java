@@ -1,4 +1,4 @@
-package com.ayamzxx.cadastroninja.Ninjas;
+package com.ayamzxx.cadastroninja;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
